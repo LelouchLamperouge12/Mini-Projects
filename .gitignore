@@ -1,0 +1,9 @@
+# Ignore solution files
+solution.html
+**/solution.html
+
+# Ignore CSS files (optional)
+*.css
+
+# Ignore temporary Windows files
+Thumbs.db
